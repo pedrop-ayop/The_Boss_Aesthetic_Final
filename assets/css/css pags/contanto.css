@@ -1,0 +1,223 @@
+/* ==========================================================================
+   RESET E CONFIGURAÇÕES GERAIS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    background-color: #14110a; /* Fundo escuro externo */
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    background-color: #1c170c;
+}
+
+/* ==========================================================================
+   HEADER (NAVBAR)
+   ========================================================================== */
+.header {
+    background-color: #1c170c;
+    padding: 20px 40px 0 40px;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+}
+
+.logo-header {
+    max-height: 55px;
+    object-fit: contain;
+}
+
+.botões {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    height: 100%;
+    align-items: center;
+}
+
+.botões a {
+    color: #8c7643;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.botões a:hover {
+    color: #dfb44f;
+}
+
+/* Aba Amarela/Dourada ativa exatamente em Contato */
+.botões a.active {
+    background-color: #dfb44f;
+    color: #1c170c;
+    font-weight: 600;
+    padding: 38px 20px;
+    margin-top: -20px;
+    display: inline-flex;
+    align-items: center;
+}
+
+.btn-entrar {
+    background-color: #dfb44f;
+    color: #1c170c;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 24px;
+    border-radius: 6px;
+    transition: opacity 0.2s;
+}
+
+.btn-entrar:hover {
+    opacity: 0.9;
+}
+
+/* Faixa Marrom com a Frase */
+.fraseresenha {
+    grid-column: 1 / -1;
+    background-color: #231c0e;
+    text-align: center;
+    padding: 12px 0;
+    margin-top: 20px;
+    margin-left: -40px;
+    margin-right: -40px;
+}
+
+.fraseresenha p {
+    color: #c5a85c;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+/* ==========================================================================
+   BANNER HERO (IMAGEM)
+   ========================================================================== */
+.image {
+    width: 100%;
+    display: block;
+}
+
+.image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ==========================================================================
+   CONTEÚDO PRINCIPAL (CONTATO / BEGE)
+   ========================================================================== */
+.content.feedback-page {
+    background-color: #ebdcc9; /* Cor de fundo bege do print */
+    padding: 50px 40px 80px 40px;
+}
+
+.content.feedback-page h1 {
+    color: #231c0e;
+    font-family: 'Georgia', serif;
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+/* GRID ADAPTADO PARA AS COLUNAS DE CONTATO */
+.feedback-container {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr; /* Coluna da esquerda um pouco mais larga para o texto */
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 50px;
+}
+
+/* COLUNA ESQUERDA (TEXTOS) */
+.column-left.content-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    align-items: flex-start; /* Alinhamento do texto à esquerda */
+    padding-left: 20px;
+}
+
+.column-left.content-contato p {
+    color: #14110a;
+    font-size: 24px; /* Tamanho proporcionalmente grande como na imagem */
+    line-height: 1.4;
+    font-weight: 400;
+}
+
+/* COLUNA DIREITA (MAPA E TITULO ENDEREÇO) */
+.column-right.content-mapa {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza o bloco do mapa */
+    gap: 15px;
+}
+
+.endereco-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #14110a;
+}
+
+.endereco-title h2 {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.pin-icon {
+    font-size: 26px;
+}
+
+/* CARD CONTÊINER DO MAPA */
+.card-img.map-wrapper {
+    width: 100%;
+    max-width: 440px; /* Mantém o mapa proporcional */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); /* Sombra suave realista do mockup */
+    background: #000;
+}
+
+.card-img.map-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE (MOBILE)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .header {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        justify-items: center;
+    }
+    .botões a.active {
+        padding: 15px;
+        margin: 0;
+    }
+    .feedback-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .column-left.content-contato {
+        align-items: center;
+        text-align: center;
+        padding: 0;
+    }
+    .column-left.content-contato p {
+        font-size: 20px;
+    }
+}
